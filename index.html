@@ -1,0 +1,1690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rudra Tax Consultancy | Financial Advisory</title>
+  <meta name="description" content="Rudra Tax Consultancy - Trusted Financial & Tax Advisory in Varanasi. GST, Income Tax, Accounting, and more.">
+  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap)" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #1a1a1a;
+      background: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; object-fit: cover; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    :root{
+      --blue:#1a56db;
+      --blue-dark:#1344b0;
+      --blue-light:#3b6ef0;
+      --blue-pale:#eff4ff;
+      --navy:#0f2356;
+      --gray-50:#f9fafb;
+      --gray-200:#e5e7eb;
+      --gray-500:#6b7280;
+      --gray-600:#4b5563;
+      --gray-700:#374151;
+      --gray-800:#1f2937;
+      --gray-900:#111827;
+      --shadow-md:0 4px 6px -1px rgba(0,0,0,.07),0 2px 4px -2px rgba(0,0,0,.05);
+      --shadow-lg:0 10px 15px -3px rgba(0,0,0,.08),0 4px 6px -4px rgba(0,0,0,.04);
+      --shadow-xl:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.06);
+      --shadow-2xl:0 25px 50px -12px rgba(0,0,0,.18);
+      --r:12px;
+      --r-lg:16px;
+      --r-xl:24px;
+      --max:1200px;
+    }
+
+    .c-dot{
+      position:fixed;
+      width:8px;
+      height:8px;
+      background:var(--blue);
+      border-radius:50%;
+      pointer-events:none;
+      z-index:99999;
+      transform:translate(-50%,-50%);
+      transition:width .2s,height .2s;
+    }
+
+    .c-ring{
+      position:fixed;
+      width:38px;
+      height:38px;
+      border:1.5px solid var(--blue);
+      border-radius:50%;
+      pointer-events:none;
+      z-index:99998;
+      transform:translate(-50%,-50%);
+      transition:width .35s,height .35s,opacity .2s;
+      opacity:.55;
+    }
+
+    .c-dot.big{width:14px;height:14px;background:var(--navy)}
+    .c-ring.big{width:60px;height:60px;opacity:.25}
+
+    #loader{
+      position:fixed;
+      inset:0;
+      background:var(--navy);
+      z-index:99990;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      gap:20px;
+      animation:lOut .6s 1.9s cubic-bezier(.76,0,.24,1) forwards;
+    }
+
+    #loader .lb{
+      font-family:'Playfair Display',serif;
+      font-size:1.5rem;
+      font-weight:700;
+      color:#fff;
+      letter-spacing:2px;
+      opacity:0;
+      transform:translateY(14px);
+      animation:lbIn .7s .2s forwards;
+    }
+
+    #loader .lw{
+      width:220px;
+      height:2px;
+      background:rgba(255,255,255,.12);
+      border-radius:2px;
+      overflow:hidden;
+      opacity:0;
+      animation:lbIn .5s .5s forwards;
+    }
+
+    #loader .lp{
+      height:100%;
+      width:0;
+      background:linear-gradient(90deg,var(--blue),var(--blue-light));
+      animation:lProg 1.4s .6s cubic-bezier(.4,0,.2,1) forwards;
+    }
+
+    @keyframes lbIn{
+      to{opacity:1;transform:translateY(0)}
+    }
+
+    @keyframes lProg{
+      to{width:100%}
+    }
+
+    @keyframes lOut{
+      0%{transform:translateY(0);opacity:1;visibility:visible}
+      100%{transform:translateY(-100%);opacity:0;visibility:hidden;pointer-events:none}
+    }
+
+    #spb{
+      position:fixed;
+      top:0;
+      left:0;
+      height:3px;
+      width:0;
+      background:linear-gradient(90deg,var(--blue),var(--blue-light));
+      z-index:9999;
+      box-shadow:0 0 8px rgba(26,86,219,.5);
+      transition:width .1s linear;
+    }
+
+    .container{max-width:var(--max);margin:0 auto;padding:0 28px}
+
+    .tag{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      font-size:.78rem;
+      font-weight:600;
+      text-transform:uppercase;
+      letter-spacing:2px;
+      color:var(--blue);
+      margin-bottom:16px;
+    }
+
+    .tag::before{
+      content:'';
+      width:28px;
+      height:2px;
+      background:var(--blue);
+      border-radius:1px;
+      transform:scaleX(0);
+      transform-origin:left;
+      transition:transform .6s ease .1s;
+    }
+
+    .tag.iv::before{transform:scaleX(1)}
+    .tag.light{color:rgba(255,255,255,.8)}
+    .tag.light::before{background:rgba(255,255,255,.5)}
+
+    h2.sec-title{
+      font-family:'Playfair Display',serif;
+      font-size:clamp(1.9rem,3.5vw,2.9rem);
+      font-weight:700;
+      line-height:1.2;
+      color:var(--gray-900);
+      margin-bottom:16px;
+    }
+
+    h2.sec-title.light{color:#fff}
+
+    .sec-sub{
+      font-size:1.05rem;
+      color:var(--gray-500);
+      max-width:600px;
+      line-height:1.75;
+    }
+
+    .sec-sub.light{color:rgba(255,255,255,.72)}
+
+    .rv,.rl,.rr{
+      opacity:0;
+      transition:opacity .75s cubic-bezier(.16,1,.3,1),transform .75s cubic-bezier(.16,1,.3,1);
+    }
+
+    .rv{transform:translateY(38px)}
+    .rl{transform:translateX(-38px)}
+    .rr{transform:translateX(38px)}
+    .rv.iv,.rl.iv,.rr.iv{opacity:1;transform:translate(0,0)}
+
+    .d1{transition-delay:.08s!important}
+    .d2{transition-delay:.16s!important}
+    .d3{transition-delay:.24s!important}
+    .d4{transition-delay:.32s!important}
+    .d5{transition-delay:.40s!important}
+
+    .nav{
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      z-index:1000;
+      background:rgba(15,35,86,0);
+      border-bottom:1px solid rgba(255,255,255,0);
+      transition:all .45s ease;
+    }
+
+    .nav.s{
+      background:rgba(255,255,255,.97);
+      backdrop-filter:blur(24px);
+      border-bottom:1px solid rgba(0,0,0,.06);
+      box-shadow:var(--shadow-md);
+    }
+
+    .nav.s .nb,.nav.s .nl a{color:var(--gray-800)}
+    .nav.s .nl a:hover{color:var(--blue)}
+    .nav.s .nl a::after{background:var(--blue)}
+
+    .ni{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      height:76px;
+    }
+
+    .nb{display:flex;align-items:center;gap:12px;color:#fff}
+    .nb img{height:44px;width:44px;border-radius:8px;object-fit:contain}
+    .nb .brand{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;line-height:1.2}
+    .nb .sub{font-size:.62rem;text-transform:uppercase;letter-spacing:1.5px;opacity:.65;font-weight:500}
+
+    .nl{display:flex;align-items:center;gap:30px}
+    .nl a{
+      font-size:.86rem;
+      font-weight:500;
+      color:rgba(255,255,255,.85);
+      transition:color .2s;
+      position:relative;
+      cursor:pointer;
+    }
+
+    .nl a:hover{color:#fff}
+    .nl a::after{
+      content:'';
+      position:absolute;
+      bottom:-4px;
+      left:0;
+      width:0;
+      height:2px;
+      background:#fff;
+      transition:width .35s cubic-bezier(.16,1,.3,1);
+      border-radius:1px;
+    }
+
+    .nl a:hover::after,.nl a.act::after{width:100%}
+    .nl a.act{color:#fff}
+    .nav.s .nl a.act{color:var(--blue)}
+    .nav.s .nl a.act::after{background:var(--blue)}
+
+    .ncta{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      padding:10px 22px;
+      background:var(--blue);
+      color:#fff!important;
+      font-size:.86rem;
+      font-weight:600;
+      border-radius:50px;
+      transition:all .35s ease;
+      box-shadow:0 2px 10px rgba(26,86,219,.4);
+      overflow:hidden;
+      position:relative;
+      cursor:pointer;
+    }
+
+    .ncta::before{
+      content:'';
+      position:absolute;
+      inset:0;
+      background:var(--blue-dark);
+      transform:translateX(-101%);
+      transition:transform .4s cubic-bezier(.16,1,.3,1);
+    }
+
+    .ncta:hover::before{transform:translateX(0)}
+    .ncta > *{position:relative;z-index:1}
+    .ncta::after{display:none!important}
+
+    .hbg{
+      display:none;
+      flex-direction:column;
+      gap:5px;
+      cursor:pointer;
+      padding:4px;
+      z-index:1001;
+      background:none;
+      border:none;
+    }
+
+    .hbg span{
+      width:24px;
+      height:2px;
+      background:#fff;
+      border-radius:2px;
+      transition:all .3s ease;
+      display:block;
+    }
+
+    .nav.s .hbg span{background:var(--gray-800)}
+    .hbg.act span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+    .hbg.act span:nth-child(2){opacity:0}
+    .hbg.act span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+
+    .hero{
+      min-height:100vh;
+      position:relative;
+      display:flex;
+      align-items:center;
+      overflow:hidden;
+      padding-top:76px;
+    }
+
+    .hero-img{
+      position:absolute;
+      inset:0;
+      background:url('https://img.magnific.com/premium-photo/photo-people-with-laptops-office_917213-83362.jpg') center/cover no-repeat;
+      transform:scale(1.08);
+      animation:heroZoom 12s ease-in-out forwards;
+    }
+
+    @keyframes heroZoom{to{transform:scale(1)}}
+
+    .hero-overlay{
+      position:absolute;
+      inset:0;
+      background:linear-gradient(105deg,rgba(9,22,58,.9) 0%,rgba(15,35,86,.72) 55%,rgba(15,35,86,.28) 100%);
+    }
+
+    .hero-grid-bg{
+      position:absolute;
+      inset:0;
+      background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+      background-size:64px 64px;
+      -webkit-mask-image:linear-gradient(to bottom,transparent,rgba(0,0,0,.5) 30%,rgba(0,0,0,.5) 70%,transparent);
+      mask-image:linear-gradient(to bottom,transparent,rgba(0,0,0,.5) 30%,rgba(0,0,0,.5) 70%,transparent);
+    }
+
+    .hero-inner{
+      display:grid;
+      grid-template-columns:1.1fr .9fr;
+      gap:60px;
+      align-items:center;
+      position:relative;
+      z-index:1;
+      padding:80px 0;
+    }
+
+    .hero-content{color:#fff;max-width:620px}
+
+    .hero-badge{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:6px 16px;
+      background:rgba(255,255,255,.1);
+      border:1px solid rgba(255,255,255,.2);
+      border-radius:50px;
+      font-size:.78rem;
+      font-weight:500;
+      color:rgba(255,255,255,.9);
+      margin-bottom:28px;
+      backdrop-filter:blur(8px);
+      opacity:0;
+      transform:translateY(14px);
+      animation:hIn .6s 2.2s forwards;
+    }
+
+    @keyframes hIn{to{opacity:1;transform:translateY(0)}}
+
+    .hero-badge .dot{
+      width:7px;
+      height:7px;
+      background:#22c55e;
+      border-radius:50%;
+      animation:pdot 2s infinite;
+    }
+
+    @keyframes pdot{
+      0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(34,197,94,.4)}
+      50%{opacity:.7;box-shadow:0 0 0 6px rgba(34,197,94,0)}
+    }
+
+    .hero h1{
+      font-family:'Playfair Display',serif;
+      font-size:clamp(2.6rem,5vw,4rem);
+      font-weight:800;
+      line-height:1.1;
+      margin-bottom:24px;
+      color:#fff;
+    }
+
+    .hero h1 .wd{
+      display:inline-block;
+      overflow:hidden;
+      vertical-align:bottom;
+      margin-right:.22em;
+    }
+
+    .hero h1 .wd span{
+      display:inline-block;
+      transform:translateY(110%);
+      animation:wRev .7s cubic-bezier(.16,1,.3,1) forwards;
+    }
+
+    @keyframes wRev{to{transform:translateY(0)}}
+    .hero h1 .acc{color:#7eb3ff}
+
+    .hero-desc{
+      font-size:1.05rem;
+      color:rgba(255,255,255,.8);
+      line-height:1.75;
+      margin-bottom:36px;
+      max-width:500px;
+      opacity:0;
+      transform:translateY(14px);
+      animation:hIn .6s 3.1s forwards;
+    }
+
+    .hero-btns{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+      opacity:0;
+      transform:translateY(14px);
+      animation:hIn .6s 3.3s forwards;
+    }
+
+    .btn-p,.btn-solid{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:14px 32px;
+      background:var(--blue);
+      color:#fff;
+      font-size:.95rem;
+      font-weight:600;
+      border-radius:50px;
+      border:none;
+      cursor:pointer;
+      position:relative;
+      overflow:hidden;
+      transition:transform .3s,box-shadow .3s;
+      box-shadow:0 4px 16px rgba(26,86,219,.45);
+    }
+
+    .btn-p::before,.btn-solid::before,.fsub::before{
+      content:'';
+      position:absolute;
+      inset:0;
+      background:var(--blue-dark);
+      transform:translateX(-101%);
+      transition:transform .4s cubic-bezier(.16,1,.3,1);
+    }
+
+    .btn-p:hover,.btn-solid:hover{
+      transform:translateY(-2px);
+      box-shadow:0 8px 28px rgba(26,86,219,.55);
+    }
+
+    .btn-p:hover::before,.btn-solid:hover::before,.fsub:hover::before{transform:translateX(0)}
+    .btn-p > *,.btn-solid > *,.fsub > *{position:relative;z-index:1}
+
+    .btn-o{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:14px 32px;
+      background:rgba(255,255,255,.1);
+      color:#fff;
+      font-size:.95rem;
+      font-weight:600;
+      border-radius:50px;
+      border:1.5px solid rgba(255,255,255,.35);
+      cursor:pointer;
+      transition:all .35s ease;
+      backdrop-filter:blur(6px);
+    }
+
+    .btn-o:hover{
+      background:rgba(255,255,255,.2);
+      border-color:rgba(255,255,255,.6);
+      transform:translateY(-2px);
+    }
+
+    .hero-trust{
+      opacity:0;
+      transform:translateX(24px);
+      animation:hIn .9s 2.7s forwards;
+    }
+
+    .trust-card{
+      background:rgba(255,255,255,.07);
+      backdrop-filter:blur(20px);
+      border:1px solid rgba(255,255,255,.15);
+      border-radius:var(--r-xl);
+      padding:36px;
+      color:#fff;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .trust-card::before{
+      content:'';
+      position:absolute;
+      top:-60px;
+      right:-60px;
+      width:200px;
+      height:200px;
+      background:radial-gradient(circle,rgba(59,110,240,.3) 0%,transparent 70%);
+      animation:tc1 6s ease-in-out infinite alternate;
+    }
+
+    @keyframes tc1{
+      0%{transform:scale(1)}
+      100%{transform:scale(1.3) translate(10px,-10px)}
+    }
+
+    .trust-card h3{
+      font-family:'Playfair Display',serif;
+      font-size:1.3rem;
+      font-weight:700;
+      margin-bottom:6px;
+    }
+
+    .trust-card > p{font-size:.85rem;color:rgba(255,255,255,.6);margin-bottom:28px}
+    .trust-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+    .trust-tags span{
+      padding:6px 14px;
+      background:rgba(255,255,255,.1);
+      border:1px solid rgba(255,255,255,.15);
+      border-radius:50px;
+      font-size:.75rem;
+      font-weight:600;
+    }
+
+    .trust-row{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      padding:14px;
+      background:rgba(255,255,255,.06);
+      border-radius:var(--r);
+      border:1px solid rgba(255,255,255,.08);
+      margin-bottom:10px;
+    }
+
+    .trust-row .ti{
+      width:38px;
+      height:38px;
+      border-radius:10px;
+      background:rgba(255,255,255,.1);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:1rem;
+      flex-shrink:0;
+    }
+
+    .trust-row .tt{font-size:.82rem;font-weight:600}
+    .trust-row .ts{font-size:.72rem;color:rgba(255,255,255,.5)}
+
+    .nums{
+      padding:60px 0;
+      background:var(--navy);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .nums::before{
+      content:'';
+      position:absolute;
+      inset:0;
+      background:radial-gradient(ellipse at 50% 50%,rgba(26,86,219,.18) 0%,transparent 70%);
+    }
+
+    .nums-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:1px;
+      background:rgba(255,255,255,.08);
+      border-radius:var(--r-lg);
+      overflow:hidden;
+      position:relative;
+      z-index:1;
+    }
+
+    .num-item{
+      background:var(--navy);
+      padding:44px 28px;
+      text-align:center;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .num-item .nn{
+      font-family:'Playfair Display',serif;
+      font-size:3rem;
+      font-weight:800;
+      color:#7eb3ff;
+      line-height:1;
+      margin-bottom:8px;
+      display:flex;
+      align-items:baseline;
+      justify-content:center;
+      gap:2px;
+    }
+
+    .num-item .nl2{
+      font-size:.8rem;
+      color:rgba(255,255,255,.45);
+      text-transform:uppercase;
+      letter-spacing:1.5px;
+    }
+
+    .about,.why,.contact{padding:100px 0;background:#fff}
+    .services,.testi{padding:100px 0;background:var(--gray-50)}
+
+    .about-grid,.why-grid,.contact-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:80px;
+      align-items:center;
+    }
+
+    .about-img-wrap,.why-img-side{position:relative}
+    .about-img{
+      width:100%;
+      height:480px;
+      border-radius:var(--r-xl);
+      object-fit:cover;
+      box-shadow:var(--shadow-2xl);
+    }
+
+    .about-exp{
+      position:absolute;
+      top:-20px;
+      left:-20px;
+      background:var(--blue);
+      color:#fff;
+      border-radius:var(--r);
+      padding:16px 22px;
+      box-shadow:0 8px 24px rgba(26,86,219,.4);
+      text-align:center;
+    }
+
+    .about-exp strong{
+      display:block;
+      font-family:'Playfair Display',serif;
+      font-size:2rem;
+      font-weight:800;
+      line-height:1;
+    }
+
+    .about-exp span{font-size:.72rem;text-transform:uppercase;letter-spacing:1px;opacity:.85}
+
+    .about-badge{
+      position:absolute;
+      bottom:-24px;
+      right:-24px;
+      background:#fff;
+      border-radius:var(--r);
+      padding:20px 24px;
+      box-shadow:var(--shadow-xl);
+      border:1px solid rgba(0,0,0,.05);
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+
+    .about-badge .abi{
+      width:46px;
+      height:46px;
+      border-radius:12px;
+      background:var(--blue-pale);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:1.3rem;
+    }
+
+    .about-pts,.why-cards{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:16px;
+      margin-top:28px;
+    }
+
+    .apt,.wc{
+      padding:16px 18px;
+      border-radius:var(--r);
+      border:1px solid var(--gray-200);
+      transition:all .35s;
+    }
+
+    .apt{
+      display:flex;
+      gap:12px;
+      align-items:flex-start;
+    }
+
+    .apt:hover,.wc:hover{
+      border-color:var(--blue);
+      background:var(--blue-pale);
+      transform:translateY(-2px);
+      box-shadow:0 4px 16px rgba(26,86,219,.1);
+    }
+
+    .apt .ai,.wc .wi{
+      width:38px;
+      height:38px;
+      border-radius:10px;
+      background:var(--blue-pale);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:.95rem;
+      flex-shrink:0;
+    }
+
+    .about-cta{
+      margin-top:32px;
+      display:flex;
+      align-items:center;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .btn-ghost{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      font-size:.9rem;
+      font-weight:600;
+      color:var(--blue);
+      border:none;
+      background:none;
+      cursor:pointer;
+    }
+
+    .sec-hdr{text-align:center;margin-bottom:64px}
+    .sec-hdr .sec-sub{margin:0 auto}
+
+    .svc-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:24px;
+    }
+
+    .svc{
+      background:#fff;
+      border-radius:var(--r-lg);
+      overflow:hidden;
+      border:1px solid var(--gray-200);
+      transition:transform .4s cubic-bezier(.16,1,.3,1),box-shadow .4s,border-color .3s;
+      position:relative;
+    }
+
+    .svc:hover{
+      transform:translateY(-8px);
+      box-shadow:var(--shadow-xl);
+      border-color:transparent;
+    }
+
+    .svc-bar{
+      position:absolute;
+      top:0;
+      left:0;
+      width:100%;
+      height:3px;
+      background:linear-gradient(90deg,var(--blue),var(--blue-light));
+      transform:scaleX(0);
+      transform-origin:left;
+      transition:transform .45s cubic-bezier(.16,1,.3,1);
+      z-index:2;
+    }
+
+    .svc:hover .svc-bar{transform:scaleX(1)}
+
+    .svc-img-wrap{overflow:hidden;position:relative;height:160px}
+    .svc-img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+    .svc:hover .svc-img{transform:scale(1.06)}
+
+    .svc-body{padding:28px}
+    .svc-ico{
+      width:48px;
+      height:48px;
+      border-radius:12px;
+      background:var(--blue-pale);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:1.3rem;
+      margin-bottom:16px;
+    }
+
+    .svc-body h3{font-size:1rem;font-weight:700;color:var(--gray-900);margin-bottom:10px}
+    .svc-body > p{font-size:.83rem;color:var(--gray-500);line-height:1.65;margin-bottom:14px}
+
+    .svc-list{display:flex;flex-direction:column;gap:7px}
+    .svc-list li{
+      font-size:.79rem;
+      color:var(--gray-600);
+      display:flex;
+      align-items:flex-start;
+      gap:8px;
+    }
+
+    .svc-list li::before{
+      content:'';
+      flex-shrink:0;
+      width:5px;
+      height:5px;
+      border-radius:50%;
+      background:var(--blue);
+      margin-top:7px;
+    }
+
+    .cta-banner{position:relative;padding:90px 0;overflow:hidden}
+    .cta-bg{
+      position:absolute;
+      inset:0;
+      background:url('') center/cover no-repeat;
+    }
+
+    .cta-overlay{
+      position:absolute;
+      inset:0;
+      background:linear-gradient(135deg,rgba(9,22,58,.93) 0%,rgba(26,86,219,.82) 100%);
+    }
+
+    .cta-inner{
+      position:relative;
+      z-index:1;
+      display:grid;
+      grid-template-columns:1fr auto;
+      gap:40px;
+      align-items:center;
+    }
+
+    .cta-inner h2{
+      font-family:'Playfair Display',serif;
+      font-size:clamp(1.8rem,3vw,2.6rem);
+      font-weight:700;
+      color:#fff;
+      margin-bottom:10px;
+    }
+
+    .cta-inner p{color:rgba(255,255,255,.72);font-size:1rem;max-width:540px}
+    .cta-btns{display:flex;gap:14px;flex-wrap:wrap;flex-shrink:0}
+
+    .btn-white,.btn-wout{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:14px 28px;
+      border-radius:50px;
+      cursor:pointer;
+      transition:all .35s;
+      white-space:nowrap;
+    }
+
+    .btn-white{
+      background:#fff;
+      color:var(--blue);
+      font-size:.9rem;
+      font-weight:700;
+    }
+
+    .btn-wout{
+      background:transparent;
+      color:#fff;
+      font-size:.9rem;
+      font-weight:600;
+      border:1.5px solid rgba(255,255,255,.4);
+    }
+
+    .why-img{
+      width:100%;
+      height:500px;
+      border-radius:var(--r-xl);
+      object-fit:cover;
+      box-shadow:var(--shadow-2xl);
+    }
+
+    .why-img-badge{
+      position:absolute;
+      top:28px;
+      left:-24px;
+      background:#fff;
+      border-radius:var(--r);
+      padding:18px 22px;
+      box-shadow:var(--shadow-xl);
+      border:1px solid rgba(0,0,0,.05);
+      min-width:200px;
+    }
+
+    .testi-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:24px;
+      margin-top:56px;
+    }
+
+    .tc{
+      background:#fff;
+      border-radius:var(--r-lg);
+      padding:32px;
+      border:1px solid var(--gray-200);
+      transition:all .4s cubic-bezier(.16,1,.3,1);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .tc:hover{
+      transform:translateY(-6px);
+      box-shadow:var(--shadow-xl);
+      border-color:transparent;
+    }
+
+    .tc .stars{color:#f59e0b;font-size:1rem;letter-spacing:3px;margin-bottom:16px}
+    .tc p{font-size:.9rem;color:var(--gray-600);line-height:1.75;margin-bottom:24px;font-style:italic}
+    .tc .ta{display:flex;align-items:center;gap:12px}
+    .tc .ta .tav{
+      width:46px;
+      height:46px;
+      border-radius:50%;
+      background:var(--blue-pale);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:1.1rem;
+      font-weight:700;
+      color:var(--blue);
+      flex-shrink:0;
+    }
+
+    .industries{
+      padding:80px 0;
+      background:linear-gradient(135deg,var(--blue) 0%,var(--navy) 100%);
+      color:#fff;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .industries::before{
+      content:'';
+      position:absolute;
+      inset:0;
+      background:url('https://img.magnific.com/premium-photo/office-with-people-working-background_1076021-647.jpg?w=2000') center/cover no-repeat;
+      opacity:.08;
+    }
+
+    .ind-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:40px;
+      flex-wrap:wrap;
+      position:relative;
+      z-index:1;
+    }
+
+    .ind-left{max-width:380px}
+    .ind-tags{display:flex;flex-wrap:wrap;gap:10px;flex:1;justify-content:flex-end}
+    .ind-tag{
+      padding:11px 22px;
+      background:rgba(255,255,255,.1);
+      border:1px solid rgba(255,255,255,.2);
+      border-radius:50px;
+      font-size:.86rem;
+      font-weight:500;
+      backdrop-filter:blur(6px);
+    }
+
+    .cinfo .sec-sub{margin-bottom:36px}
+
+    .ccard{
+      display:flex;
+      align-items:flex-start;
+      gap:14px;
+      padding:22px;
+      background:var(--gray-50);
+      border-radius:var(--r);
+      border:1px solid var(--gray-200);
+      margin-bottom:14px;
+      transition:all .35s cubic-bezier(.16,1,.3,1);
+    }
+
+    .ccard:hover{
+      border-color:var(--blue);
+      box-shadow:0 8px 24px rgba(26,86,219,.1);
+      transform:translateX(4px);
+    }
+
+    .ccard .ci{
+      flex-shrink:0;
+      width:44px;
+      height:44px;
+      border-radius:11px;
+      background:var(--blue-pale);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:1.1rem;
+      color:var(--blue);
+    }
+
+    .cform{
+      background:#fff;
+      border-radius:var(--r-xl);
+      padding:40px;
+      box-shadow:var(--shadow-lg);
+      border:1px solid var(--gray-200);
+    }
+
+    .cform h3{
+      font-family:'Playfair Display',serif;
+      font-size:1.4rem;
+      font-weight:700;
+      color:var(--gray-900);
+      margin-bottom:6px;
+    }
+
+    .cform > p{font-size:.86rem;color:var(--gray-500);margin-bottom:28px}
+    .frow{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+    .fg{margin-bottom:14px}
+    .fg label{display:block;font-size:.8rem;font-weight:600;color:var(--gray-700);margin-bottom:6px}
+
+    .fg input,.fg select,.fg textarea{
+      width:100%;
+      padding:12px 15px;
+      border:1.5px solid var(--gray-200);
+      border-radius:var(--r);
+      font-family:'Inter',sans-serif;
+      font-size:.86rem;
+      color:var(--gray-800);
+      transition:border-color .2s,box-shadow .2s;
+      background:#fff;
+    }
+
+    .fg input:focus,.fg select:focus,.fg textarea:focus{
+      outline:none;
+      border-color:var(--blue);
+      box-shadow:0 0 0 3px rgba(26,86,219,.1);
+    }
+
+    .fg textarea{resize:vertical;min-height:100px}
+
+    .fsub{
+      width:100%;
+      padding:14px;
+      background:var(--blue);
+      color:#fff;
+      font-family:'Inter',sans-serif;
+      font-size:.95rem;
+      font-weight:600;
+      border:none;
+      border-radius:50px;
+      cursor:pointer;
+      transition:transform .3s,box-shadow .3s;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      box-shadow:0 4px 14px rgba(26,86,219,.3);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .fsub:hover{
+      transform:translateY(-2px);
+      box-shadow:0 8px 24px rgba(26,86,219,.4);
+    }
+
+    .footer{
+      background:var(--gray-900);
+      color:#fff;
+      padding:64px 0 0;
+    }
+
+    .footer-top{
+      display:grid;
+      grid-template-columns:2fr 1fr 1fr 1fr;
+      gap:40px;
+      padding-bottom:48px;
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+
+    .fb .fl{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+    .fb .fl img{height:42px;width:42px;border-radius:8px;object-fit:contain}
+    .fb .fl span{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700}
+    .fb > p{font-size:.84rem;color:rgba(255,255,255,.55);line-height:1.75;margin-bottom:24px}
+    .fsocials{display:flex;gap:10px}
+
+    .fsocials a{
+      width:36px;
+      height:36px;
+      border-radius:50%;
+      background:rgba(255,255,255,.08);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:.85rem;
+      transition:all .3s;
+      color:rgba(255,255,255,.6);
+    }
+
+    .fcol h4{
+      font-size:.8rem;
+      font-weight:600;
+      text-transform:uppercase;
+      letter-spacing:1px;
+      margin-bottom:20px;
+      color:rgba(255,255,255,.4);
+    }
+
+    .fcol ul li{margin-bottom:12px}
+    .fcol ul li a{font-size:.86rem;color:rgba(255,255,255,.65)}
+    .fbot{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:22px 0;
+      font-size:.78rem;
+      color:rgba(255,255,255,.35);
+    }
+
+    .wafab{
+      position:fixed;
+      bottom:28px;
+      right:28px;
+      z-index:998;
+      width:60px;
+      height:60px;
+      border-radius:50%;
+      background:#25D366;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      box-shadow:0 4px 20px rgba(37,211,102,.4);
+      transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .3s;
+      animation:wfPulse 2s infinite;
+    }
+
+    .wafab svg{width:30px;height:30px;fill:#fff}
+
+    @keyframes wfPulse{
+      0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.4)}
+      50%{box-shadow:0 4px 20px rgba(37,211,102,.6),0 0 0 10px rgba(37,211,102,.07)}
+    }
+
+    @media(max-width:1024px){
+      .hero-inner,.about-grid,.why-grid,.contact-grid{grid-template-columns:1fr}
+      .hero-trust{display:none}
+      .hero-content{max-width:100%;text-align:center}
+      .hero-desc{margin:0 auto 32px}
+      .hero-btns{justify-content:center}
+      .about-img-wrap,.why-img-side{order:-1}
+      .about-exp,.about-badge{display:none}
+      .why-img-badge{left:12px}
+      .svc-grid{grid-template-columns:repeat(2,1fr)}
+      .testi-grid{grid-template-columns:1fr 1fr}
+      .footer-top{grid-template-columns:1fr 1fr}
+      .nums-grid{grid-template-columns:repeat(2,1fr)}
+      .cta-inner{grid-template-columns:1fr;text-align:center}
+      .cta-btns{justify-content:center}
+      .ind-inner{flex-direction:column;text-align:center}
+      .ind-tags{justify-content:center}
+    }
+
+    @media(max-width:768px){
+      .c-dot,.c-ring{display:none}
+      .nl{
+        display:none;
+        position:fixed;
+        top:0;
+        left:0;
+        width:100%;
+        height:100vh;
+        background:rgba(15,35,86,.97);
+        backdrop-filter:blur(20px);
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        gap:28px;
+        z-index:999;
+      }
+
+      .nl.act{display:flex!important}
+      .nl a{font-size:1.2rem;color:#fff!important}
+      .nl a::after{background:#fff!important}
+      .hbg{display:flex}
+      .svc-grid{grid-template-columns:1fr}
+      .testi-grid{grid-template-columns:1fr}
+      .about-pts,.why-cards{grid-template-columns:1fr}
+      .frow{grid-template-columns:1fr}
+      .footer-top{grid-template-columns:1fr}
+      .fbot{flex-direction:column;gap:8px;text-align:center}
+      .nums-grid{grid-template-columns:1fr 1fr}
+    }
+
+    @media(max-width:480px){
+      .container{padding:0 16px}
+      .hero{padding-bottom:60px}
+      .hero-btns{flex-direction:column;width:100%}
+      .btn-p,.btn-o,.btn-solid,.btn-white,.btn-wout,.ncta{width:100%;justify-content:center}
+      .nums-grid{grid-template-columns:1fr 1fr}
+    }
+  </style>
+</head>
+<body>
+
+<div id="spb"></div>
+<div class="c-dot" id="cDot"></div>
+<div class="c-ring" id="cRing"></div>
+
+<div id="loader">
+  <div class="lb">Rudra Tax Consultancy</div>
+  <div class="lw"><div class="lp"></div></div>
+</div>
+
+<nav class="nav" id="nav">
+  <div class="container ni">
+    <a href="#home" class="nb">
+      <img src="logo.jpeg" alt="Rudra Tax Consultancy Logo">
+      <div>
+        <div class="brand">Rudra Tax Consultancy</div>
+        <div class="sub">Financial Advisory</div>
+      </div>
+    </a>
+
+        <div class="nl" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="https://wa.me/917607342796" class="ncta" target="_blank" rel="noopener">
+        <span>Book Now</span>
+      </a>
+    </div>
+
+    <button class="hbg" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-img"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grid-bg"></div>
+
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge"><span class="dot"></span>Trusted by 600+ businesses across India</div>
+
+      <h1>
+        <span class="wd"><span style="animation-delay:2.3s">Your</span></span>
+        <span class="wd"><span style="animation-delay:2.45s">Trusted</span></span>
+        <span class="wd"><span style="animation-delay:2.6s">Partner</span></span>
+        <span class="wd"><span style="animation-delay:2.75s">in</span></span><br>
+        <span class="wd acc"><span style="animation-delay:2.9s">Tax</span></span>
+        <span class="wd acc"><span style="animation-delay:3.0s">&amp;</span></span>
+        <span class="wd acc"><span style="animation-delay:3.1s">Finance</span></span>
+      </h1>
+
+      <p class="hero-desc">Expert financial consultancy in Varanasi From GST compliance to portfolio management, we deliver reliable solutions for businesses and individuals.</p>
+
+      <div class="hero-btns">
+        <a href="https://wa.me/917607342796" class="ncta" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> Book Now
+        </a>
+        
+        <a href="#services" class="btn-o"><span>Explore Services</span></a>
+      </div>
+    </div>
+
+    <div class="hero-trust">
+      <div class="trust-card">
+        <h3>Why Choose Us?</h3>
+        <p>Comprehensive financial advisory you can rely on</p>
+        <div class="trust-tags"><span>GST</span><span>Income Tax</span><span>Accounting</span><span>ROC</span><span>Audit</span><span>Portfolio</span></div>
+        <div class="trust-row"><div class="ti">⚖️</div><div><div class="tt">Regulatory Compliance</div><div class="ts">100% Accuracy Guaranteed</div></div></div>
+        <div class="trust-row"><div class="ti">📊</div><div><div class="tt">Expert Advisory</div><div class="ts">Tax Planning &amp; Optimization</div></div></div>
+        <div class="trust-row"><div class="ti">🏆</div><div><div class="tt">Client-First Approach</div><div class="ts">Personalized Solutions</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="nums">
+  <div class="container">
+    <div class="nums-grid">
+      <div class="num-item rv"><div class="nn"><span class="cnt" data-target="15">0</span><span class="suf">+</span></div><div class="nl2">Services Offered</div></div>
+      <div class="num-item rv d1"><div class="nn"><span class="cnt" data-target="600">0</span><span class="suf">+</span></div><div class="nl2">Happy Clients</div></div>
+      <div class="num-item rv d2"><div class="nn"><span class="cnt" data-target="8">0</span><span class="suf">+</span></div><div class="nl2">Years Experience</div></div>
+      <div class="num-item rv d3"><div class="nn"><span class="cnt" data-target="100">0</span><span class="suf">%</span></div><div class="nl2">Compliance Rate</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-img-wrap rl">
+      <img class="about-img" src="https://static.vecteezy.com/system/resources/thumbnails/037/488/706/small_2x/ai-generated-abstract-blurred-interior-modern-office-space-copy-space-free-photo.jpg" alt="Financial Advisory Varanasi">
+      <div class="about-exp"><strong>8+</strong><span>Years<br>Expertise</span></div>
+      <div class="about-badge"><div class="abi">🏆</div><div><h4>600+ Clients</h4><p>Across India</p></div></div>
+    </div>
+
+    <div class="about-content rr">
+      <div class="tag">About Us</div>
+      <h2 class="sec-title">Professional Financial &amp; Tax Advisory Firm</h2>
+      <p class="sec-sub">Rudra Tax Consultancy is a professional financial and tax advisory firm providing comprehensive services in accounting, taxation, GST compliance, and corporate advisory with offices in Varanasi.</p>
+      <p class="sec-sub" style="margin-top:12px">With extensive industry experience, we support individuals, startups, and businesses in managing their financial, regulatory, and compliance requirements efficiently.</p>
+
+      <div class="about-pts">
+        <div class="apt"><div class="ai">⚖️</div><div><h4>Expert Team</h4><p>Finance Professionals</p></div></div>
+        <div class="apt"><div class="ai">📋</div><div><h4>All-in-One</h4><p>Comprehensive solutions</p></div></div>
+        <div class="apt"><div class="ai">⏱️</div><div><h4>Timely Filing</h4><p>On-time compliance</p></div></div>
+        <div class="apt"><div class="ai">💰</div><div><h4>Cost Effective</h4><p>Transparent &amp; affordable</p></div></div>
+      </div>
+
+      <div class="about-cta">
+        <a href="https://wa.me/917607342796" class="ncta" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> Book Now
+        </a>
+        
+        <a href="#services" class="btn-ghost">View All Services →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="sec-hdr rv">
+      <div class="tag">Our Services</div>
+      <h2 class="sec-title">Comprehensive Financial Solutions</h2>
+      <p class="sec-sub">From bookkeeping to business consulting, we offer end-to-end professional services tailored to your needs.</p>
+    </div>
+
+    <div class="svc-grid">
+      <div class="svc rv"><div class="svc-bar"></div><div class="svc-img-wrap"><img class="svc-img" src="https://static.vecteezy.com/system/resources/previews/007/950/992/non_2x/accounting-concept-businesswoman-working-using-calculator-in-office-free-photo.jpg" alt="Accounting"></div><div class="svc-body"><div class="svc-ico">📊</div><h3>Accounting &amp; Bookkeeping</h3><p>Complete bookkeeping, financial statements, and reporting using Tally Prime.</p><ul class="svc-list"><li>Balance Sheet &amp; Financial Statements</li><li>Ledger &amp; Bank Reconciliation</li><li>Debtors &amp; Creditors Management</li><li>Monthly &amp; Quarterly Reporting</li><li>Ageing Reports &amp; Financial Analysis</li></ul></div></div>
+      <div class="svc rv d1"><div class="svc-bar"></div><div class="svc-img-wrap"><img class="svc-img" src="https://www.jsalaw.com/wp-content/uploads/2025/09/GST.jpg" alt="GST"></div><div class="svc-body"><div class="svc-ico">📄</div><h3>GST Consultancy &amp; Compliance</h3><p>End-to-end GST services from registration to audit and litigation support.</p><ul class="svc-list"><li>GST Registration &amp; Return Filing</li><li>GST Reconciliation &amp; ITC Management</li><li>GST Audit (GSTR 9 / 9C / 4)</li><li>E-way Bill, E-Invoicing &amp; LUT</li><li>GST Notices &amp; Representation</li></ul></div></div>
+      <div class="svc rv d2"><div class="svc-bar"></div><div class="svc-img-wrap"><img class="svc-img" src="https://static.vecteezy.com/system/resources/previews/023/970/646/large_2x/tax-payment-and-tax-deduction-planning-concept-individual-and-business-strategies-to-reduce-tax-burden-expenses-account-vat-income-tax-and-property-tax-net-income-money-and-credit-photo.JPG" alt="Income Tax"></div><div class="svc-body"><div class="svc-ico">💵</div><h3>Income Tax &amp; TDS Services</h3><p>Comprehensive income tax return filing, planning, and advisory for all entity types.</p><ul class="svc-list"><li>ITR Filing (Individual to Trust)</li><li>TDS &amp; TCS Compliance</li><li>Tax Planning &amp; Advisory</li><li>NRI &amp; International Taxation</li><li>IT Notices &amp; Representation</li></ul></div></div>
+      <div class="svc rv"><div class="svc-bar"></div><div class="svc-img-wrap"><img class="svc-img" src="https://static.vecteezy.com/system/resources/previews/015/008/476/non_2x/12-pages-of-minimalist-photography-portfolio-layout-design-template-magazine-proposal-profile-brochure-template-design-vector.jpg" alt="Portfolio"></div><div class="svc-body"><div class="svc-ico">📈</div><h3>Portfolio Management</h3><p>Investment advisory for mutual funds, gold, silver bonds, and diversified portfolios.</p><ul class="svc-list"><li>Risk Management &amp; Analysis</li><li>Discretionary &amp; Advisory Services</li><li>Tax-Aware Portfolio Management</li><li>Mutual Fund &amp; Bond Advisory</li><li>Specialized Asset Management</li></ul></div></div>
+      <div class="svc rv d1"><div class="svc-bar"></div><div class="svc-img-wrap"><img class="svc-img" src="https://selfaudit.net/wp-content/uploads/2020/02/corporate-compliance-empresas-software-selfaudit-scaled.jpg " alt="MCA"></div><div class="svc-body"><div class="svc-ico">🏢</div><h3>MCA &amp; Corporate Compliance</h3><p>Company incorporation, ROC filings, and corporate governance advisory.</p><ul class="svc-list"><li>Company Incorporation &amp; Registration</li><li>Annual ROC Filings (AOC-4 / MGT-7A)</li><li>Director KYC &amp; Statutory Filings</li><li>LLP Services &amp; Compliance</li><li>Corporate Governance Advisory</li></ul></div></div>
+      <div class="svc rv d2"><div class="svc-bar"></div><div class="svc-img-wrap"><img class="svc-img" src="https://wiss.com/wp-content/uploads/2024/05/Blog-Image-70.png" alt="Audit"></div><div class="svc-body"><div class="svc-ico">🔍</div><h3>Audit &amp; Business Consulting</h3><p>Internal audit, financial modelling, cost control, and business advisory.</p><ul class="svc-list"><li>Internal Audit &amp; Certification</li><li>Financial Modelling &amp; Advisory</li><li>Cost Ascertainment &amp; Control</li><li>Budgetary &amp; Working Capital Strategies</li><li>Valuation &amp; Reconciliation Reports</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="cta-bg"></div>
+  <div class="cta-overlay"></div>
+  <div class="container cta-inner rv">
+    <div>
+      <h2>Ready to Simplify Your Finances?</h2>
+      <p>Get a free consultation from our experts. We'll help you stay compliant, save taxes, and grow your business confidently.</p>
+    </div>
+    <div class="cta-btns">
+        <a href="https://wa.me/917607342796" class="ncta" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> Book Now
+        </a>
+        <a href="tel:+917607342796" class="btn-wout">Call Us Now</a>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="container why-grid">
+    <div class="why-img-side rl">
+      <img class="why-img" src="https://as1.ftcdn.net/v2/jpg/04/40/29/94/1000_F_440299419_s4b12RfNDJvpplheVDmKdhFGJiHlAYNs.jpg" alt="Why Choose Rudra Tax Consultancy">
+      <div class="why-img-badge"><div class="stars">★★★★★</div><h4>Highly Rated Service</h4><p>Trusted by 600+ clients</p></div>
+    </div>
+
+    <div class="rr">
+      <div class="tag">Why Choose Us</div>
+      <h2 class="sec-title">Why Rudra Tax Consultancy?</h2>
+      <p class="sec-sub">We bring expertise, reliability, and a client-first approach to every engagement, ensuring your financial goals are met with precision.</p>
+
+      <div class="why-cards">
+        <div class="wc"><div class="wi">📚</div><h4>Deep Expertise</h4><p>Experienced professionals with strong taxation, accounting, and compliance knowledge.</p></div>
+        <div class="wc"><div class="wi">🛠️</div><h4>One-Stop Solution</h4><p>Comprehensive financial and compliance solutions all under one roof.</p></div>
+        <div class="wc"><div class="wi">⏰</div><h4>Timely &amp; Accurate</h4><p>On-time statutory compliance with accuracy and attention to detail.</p></div>
+        <div class="wc"><div class="wi">🤝</div><h4>Client Focused</h4><p>Personalized advisory with transparent and cost-effective services.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testi" id="testimonials">
+  <div class="container">
+    <div class="sec-hdr rv">
+      <div class="tag">Client Reviews</div>
+      <h2 class="sec-title">What Our Clients Say</h2>
+      <p class="sec-sub">Don't just take our word for it - here's what our satisfied clients have to say.</p>
+    </div>
+
+    <div class="testi-grid">
+      <div class="tc rv"><div class="stars">★★★★★</div><p>"Rudra Tax Consultancy has been handling our GST and ITR filings for over 3 years. Always professional, always on time. Their advice has saved us significant taxes every year. Highly recommended!"</p><div class="ta"><div class="tav">RG</div><div><h5>Ramesh Gupta</h5><span>Business Owner, Varanasi</span></div></div></div>
+      <div class="tc rv d2"><div class="stars">★★★★★</div><p>"The team helped us with company incorporation and all ROC filings seamlessly. Their knowledge of corporate compliance is exceptional and the service is always prompt. Truly a one-stop solution."</p><div class="ta"><div class="tav">PS</div><div><h5>Priya Sharma</h5><span>Director, Tech Startup</span></div></div></div>
+      <div class="tc rv d4"><div class="stars">★★★★★</div><p>"Outstanding portfolio management. They understood our risk profile and delivered great returns. The tax-aware investment approach has been a game-changer for our family's financial planning."</p><div class="ta"><div class="tav">AV</div><div><h5>Anil Verma</h5><span>Retired Professional, Varanasi</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="industries">
+  <div class="container ind-inner rv">
+    <div class="ind-left">
+      <div class="tag light">Industries We Serve</div>
+      <h2 class="sec-title light">Across All Sectors</h2>
+      <p class="sec-sub light">Serving businesses and individuals across diverse industries with specialized financial expertise.</p>
+    </div>
+    <div class="ind-tags">
+      <div class="ind-tag">Startups &amp; SMEs</div>
+      <div class="ind-tag">Manufacturing</div>
+      <div class="ind-tag">Trading Companies</div>
+      <div class="ind-tag">E-commerce</div>
+      <div class="ind-tag">Service Providers</div>
+      <div class="ind-tag">Professionals</div>
+      <div class="ind-tag">Individual Taxpayers</div>
+      <div class="ind-tag">Real Estate</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+    <div class="cinfo rl">
+      <div class="tag">Get In Touch</div>
+      <h2 class="sec-title">Let's Discuss Your Financial Needs</h2>
+      <p class="sec-sub">Reach out to us for a consultation. We're here to help you navigate tax, finance, and compliance.</p>
+
+      <div style="margin-top:32px">
+        <div class="ccard"><div class="ci">📍</div><div><h4>Head Office – Varanasi</h4><p>Near SBI Bank Branch Nadesar, Varanasi, 221002<br>Uttar Pradesh, India</p></div></div>
+        <div class="ccard"><div class="ci">📞</div><div><h4>Phone</h4><p><a href="tel:+917607342796">+91 7607342796</a></p></div></div>
+        <div class="ccard"><div class="ci">✉️</div><div><h4>Email</h4><p><a href="mailto:rudrataxconsultancy.pvt.ltd@gmail.com">rudrataxconsultancy.pvt.ltd@gmail.com</a></p></div></div>
+      </div>
+    </div>
+
+    <div class="rr">
+      <div class="cform">
+        <h3>Send Us a Message</h3>
+        <p>Fill out the form and we'll get back to you within 24 hours.</p>
+
+        <form id="contactForm">
+          <div class="frow">
+            <div class="fg"><label for="fname">Full Name</label><input type="text" id="fname" placeholder="Your full name" required></div>
+            <div class="fg"><label for="fphone">Phone Number</label><input type="tel" id="fphone" placeholder="+91 XXXXX XXXXX" required></div>
+          </div>
+          <div class="fg"><label for="femail">Email Address</label><input type="email" id="femail" placeholder="your@email.com" required></div>
+          <div class="fg">
+            <label for="fservice">Service Required</label>
+            <select id="fservice">
+              <option value="">Select a service</option>
+              <option>Accounting &amp; Bookkeeping</option>
+              <option>GST Consultancy &amp; Compliance</option>
+              <option>Income Tax &amp; TDS Services</option>
+              <option>Portfolio Management</option>
+              <option>MCA &amp; Corporate Compliance</option>
+              <option>Audit &amp; Business Consulting</option>
+              <option>Home &amp; SME Loan Services</option>
+              <option>Real Estate &amp; RERA Services</option>
+              <option>GEM Portal &amp; Tenders</option>
+              <option>Indirect Tax &amp; Customs</option>
+              <option>Export &amp; FEMA Compliance</option>
+              <option>Business Registrations</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="fg"><label for="fmessage">Your Message</label><textarea id="fmessage" placeholder="Tell us about your requirements..." rows="4"></textarea></div>
+          <button type="submit" class="fsub"><span>Send via WhatsApp</span></button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="fb">
+        <div class="fl">
+          <img src="logo.jpeg" alt="Rudra Tax Consultancy">
+          <span>Rudra Tax Consultancy</span>
+        </div>
+        <p>Trusted financial consultancy in Varanasi Expert Accounting, GST, and Tax Advisory for businesses and individuals across India.</p>
+        <div class="fsocials">
+  <a href="https://wa.me/917607342796" target="_blank" rel="noopener">W</a>
+  <a href="mailto:rudrataxconsultancy.pvt.ltd@gmail.com">✉</a>
+  <a href="tel:+917607342796" title="Call">📞</a>
+</div>
+</div>
+      </div>
+
+      <div class="fcol"><h4>Quick Links</h4><ul><li><a href="#about">About Us</a></li><li><a href="#services">Services</a></li><li><a href="#why">Why Us</a></li><li><a href="#testimonials">Reviews</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div class="fcol"><h4>Key Services</h4><ul><li><a href="#services">GST Compliance</a></li><li><a href="#services">Income Tax</a></li><li><a href="#services">Accounting</a></li><li><a href="#services">ROC Filings</a></li><li><a href="#services">Loan Services</a></li><li><a href="#services">Portfolio Mgmt</a></li></ul></div>
+      <div class="fcol"><h4>Contact Us</h4><ul><li><a href="tel:+917607342796">+91 7607342796</a></li><li><a href="mailto:rudrataxconsultancy.pvt.ltd@gmail.com">Email Us</a></li><li><a href="[rudrataxconsultancy.com](https://www.rudrataxconsultancy.com)" target="_blank" rel="noopener">Website</a></li><li><a href="#">Near SBI Bank Branch, Nadesar</a></li><li><a href="#">Varanasi, UP - 221002</a></li></ul></div>
+    </div>
+
+    <div class="fbot">
+      <span>© 2026 Rudra Tax Consultancy. All rights reserved.</span>
+      <span>Near SBI Bank Branch Nadesar, Varanasi, 221002</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/917607342796" class="wafab" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.611.611l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.387 0-4.597-.822-6.34-2.201l-.442-.361-3.086 1.034 1.034-3.086-.361-.442A9.956 9.956 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+</a>
+
+<script>
+(function(){
+  var dot=document.getElementById('cDot');
+  var ring=document.getElementById('cRing');
+  var mx=0,my=0,rx=0,ry=0;
+
+  document.addEventListener('mousemove',function(e){
+    mx=e.clientX;
+    my=e.clientY;
+    if(dot){
+      dot.style.left=mx+'px';
+      dot.style.top=my+'px';
+    }
+  });
+
+  function ar(){
+    rx+=(mx-rx)*.12;
+    ry+=(my-ry)*.12;
+    if(ring){
+      ring.style.left=rx+'px';
+      ring.style.top=ry+'px';
+    }
+    requestAnimationFrame(ar);
+  }
+  ar();
+
+  document.querySelectorAll('a,button').forEach(function(el){
+    el.addEventListener('mouseenter',function(){
+      if(dot) dot.classList.add('big');
+      if(ring) ring.classList.add('big');
+    });
+    el.addEventListener('mouseleave',function(){
+      if(dot) dot.classList.remove('big');
+      if(ring) ring.classList.remove('big');
+    });
+  });
+
+  var spb=document.getElementById('spb');
+  var nav=document.getElementById('nav');
+
+  function upd(){
+    var st=document.documentElement.scrollTop||document.body.scrollTop;
+    var sh=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+    if(spb) spb.style.width=(sh>0?st/sh*100:0)+'%';
+    if(nav) nav.classList.toggle('s',window.scrollY>60);
+
+    var secs=document.querySelectorAll('section[id]');
+    var sy=window.scrollY+100;
+
+    secs.forEach(function(s){
+      var lnk=nav ? nav.querySelector('.nl a[href="#'+s.id+'"]') : null;
+      if(lnk){
+        if(s.offsetTop<=sy && s.offsetTop+s.offsetHeight>sy){
+          nav.querySelectorAll('.nl a').forEach(function(a){a.classList.remove('act')});
+          lnk.classList.add('act');
+        }
+      }
+    });
+  }
+
+  window.addEventListener('scroll',upd);
+  upd();
+
+  var hbg=document.getElementById('hamburger');
+  var nl=document.getElementById('navLinks');
+
+  if(hbg && nl){
+    hbg.addEventListener('click',function(){
+      hbg.classList.toggle('act');
+      nl.classList.toggle('act');
+    });
+
+    nl.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        hbg.classList.remove('act');
+        nl.classList.remove('act');
+      });
+    });
+  }
+
+  var revEls=document.querySelectorAll('.rv,.rl,.rr,.tag');
+  var counted=new Set();
+
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        e.target.classList.add('iv');
+
+        var cnts=e.target.querySelectorAll('.cnt[data-target]');
+        cnts.forEach(function(c){
+          if(!counted.has(c)){
+            counted.add(c);
+            var target=parseInt(c.getAttribute('data-target'),10);
+            var dur=2000,start=null,from=0;
+
+            function step(ts){
+              if(!start) start=ts;
+              var p=Math.min((ts-start)/dur,1);
+              var ease=1-Math.pow(1-p,3);
+              c.textContent=Math.round(from+ease*(target-from));
+              if(p<1) requestAnimationFrame(step);
+              else c.textContent=target;
+            }
+            requestAnimationFrame(step);
+          }
+        });
+      }
+    });
+  },{threshold:0.15,rootMargin:'0px 0px -40px 0px'});
+
+  revEls.forEach(function(el){io.observe(el)});
+  document.querySelectorAll('.num-item').forEach(function(el){io.observe(el)});
+
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var id=this.getAttribute('href');
+      if(id==='#' || id==='#home'){
+        e.preventDefault();
+        window.scrollTo({top:0,behavior:'smooth'});
+        return;
+      }
+      var t=document.querySelector(id);
+      if(t){
+        e.preventDefault();
+        t.scrollIntoView({behavior:'smooth'});
+      }
+    });
+  });
+
+  var form=document.getElementById('contactForm');
+  if(form){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+
+      var name=document.getElementById('fname').value.trim();
+      var phone=document.getElementById('fphone').value.trim();
+      var email=document.getElementById('femail').value.trim();
+      var service=document.getElementById('fservice').value;
+      var message=document.getElementById('fmessage').value.trim();
+
+      var t='Hello%2C%20I%20would%20like%20to%20inquire%20about%20Rudra%20Tax%20Consultancy%20services.%0A%0A';
+      t+='Name%3A%20'+encodeURIComponent(name)+'%0A';
+      t+='Phone%3A%20'+encodeURIComponent(phone)+'%0A';
+      t+='Email%3A%20'+encodeURIComponent(email)+'%0A';
+      if(service) t+='Service%3A%20'+encodeURIComponent(service)+'%0A';
+      if(message) t+='Message%3A%20'+encodeURIComponent(message);
+
+      window.open('https://wa.me/917607342796?text='+t,'_blank');
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
